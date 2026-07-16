@@ -1,0 +1,65 @@
+name: tik_prompter
+description: "TikPrompter — Teleprompter for TikTok creators. Record with a scrolling script or overlay it over any app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # Camera + Recording
+  camerawesome: ^2.5.0
+
+  # Local database — scripts & folders
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # Settings persistence
+  shared_preferences: ^2.3.2
+
+  # Permissions (camera, mic, overlay)
+  permission_handler: ^11.3.1
+
+  # .txt file import
+  file_picker: ^8.1.3
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Path utilities
+  path_provider: ^2.1.5
+
+  # Internationalization
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_gen_runner: ^5.7.0
+
+flutter:
+  uses-material-design: true
+
+  generate: true
+
+  assets:
+    - assets/
+
+  fonts:
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/SpaceGrotesk-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/SpaceGrotesk-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/SpaceGrotesk-Bold.ttf
+          weight: 700
